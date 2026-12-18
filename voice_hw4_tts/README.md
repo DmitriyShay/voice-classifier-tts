@@ -52,3 +52,9 @@ curl -H "X-API-Key: $VOICE_API_KEY" -F "file=@data/demo.wav" http://127.0.0.1:80
 python -m unittest discover -s tests -v
 ```
 
+
+Для результатов и ограничений откройте `ОТЧЁТ_TTS.md`, для воспроизводимого эксперимента — `voice_priority_tts.ipynb`.
+
+
+
+
