@@ -1,0 +1,6 @@
+model,id,text,true,predicted,score_urgent
+TF-IDF + Logistic Regression,audio_15_not_urgent,You should consult your lawyer if you are not sure you have all the necessary rights to distribute the work.,not_urgent,urgent,0.593688528562587
+PyTorch BiLSTM,audio_08_not_urgent,"Today we will have a chat about what physiology is, what it deals with, and what kind of discipline it is, so we will try to be very informal.",not_urgent,urgent,0.9627306461334229
+PyTorch BiLSTM,audio_10_not_urgent,"A straight line has the characteristic of having a constant rate of growth or decline, so for a straight line, the derivative will be constant. The equation of the line is y equals mx plus q, and the rate of change is precisely represented by the value of m.",not_urgent,urgent,0.554475724697113
+PyTorch BiLSTM,audio_15_not_urgent,You should consult your lawyer if you are not sure you have all the necessary rights to distribute the work.,not_urgent,urgent,0.8616396188735962
+BERT-tiny,audio_15_not_urgent,You should consult your lawyer if you are not sure you have all the necessary rights to distribute the work.,not_urgent,urgent,0.5012680292129517

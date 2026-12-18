@@ -1,0 +1,32 @@
+{
+  "TF-IDF + Logistic Regression": [
+    [
+      3,
+      1
+    ],
+    [
+      0,
+      4
+    ]
+  ],
+  "PyTorch BiLSTM": [
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "BERT-tiny": [
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      4
+    ]
+  ]
+}

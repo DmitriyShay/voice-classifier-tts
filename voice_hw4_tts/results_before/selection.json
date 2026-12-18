@@ -1,0 +1,11 @@
+{
+  "winner": "TF-IDF + Logistic Regression",
+  "bilstm_epoch": 4,
+  "bert_epoch": 1,
+  "bert_base": "prajjwal1/bert-tiny",
+  "bert_revision": "6f75de8b60a9f8a2fdf7b69cbd86d9e64bcb3837",
+  "labels": {
+    "0": "not_urgent",
+    "1": "urgent"
+  }
+}

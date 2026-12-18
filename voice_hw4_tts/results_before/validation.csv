@@ -1,0 +1,4 @@
+model,val_macro_f1,val_accuracy
+TF-IDF + Logistic Regression,1.0,1.0
+PyTorch BiLSTM,0.7333333333333334,0.75
+BERT-tiny,0.3333333333333333,0.5

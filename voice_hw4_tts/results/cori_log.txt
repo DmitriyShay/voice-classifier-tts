@@ -1,0 +1,26 @@
+/home/user/voice_hw4_tts/synthesize_cori.py:6: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice
+audio_03_urgent 1
+audio_04_urgent 2
+audio_05_urgent 3
+audio_06_urgent 4
+audio_07_urgent 5
+audio_08_urgent 6
+audio_10_urgent 7
+audio_13_urgent 8
+audio_15_urgent 9
+audio_16_urgent 10
+audio_17_urgent 11
+audio_20_urgent 12
+audio_01_not_urgent 13
+audio_02_not_urgent 14
+audio_03_not_urgent 15
+audio_04_not_urgent 16
+audio_06_not_urgent 17
+audio_09_not_urgent 18
+audio_12_not_urgent 19
+audio_14_not_urgent 20
+audio_16_not_urgent 21
+audio_17_not_urgent 22
+audio_18_not_urgent 23
+audio_19_not_urgent 24

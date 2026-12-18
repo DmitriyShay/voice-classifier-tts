@@ -1,0 +1,10 @@
+model,id,text,true,predicted,score_urgent
+TF-IDF + Logistic Regression,audio_15_not_urgent,You should consult your lawyer if you are not sure you have all the necessary rights to distribute the work.,not_urgent,urgent,0.5594438330794737
+PyTorch BiLSTM,audio_01_urgent,"Attention! This is not a drill! There is a fire in the building, everyone must evacuate immediately using the emergency exits! I repeat, leave immediately!",urgent,not_urgent,0.4653131067752838
+PyTorch BiLSTM,audio_11_urgent,"A flood is coming! The water is rising quickly—if we stay here, we’ll be trapped! We need to get to higher ground, now!",urgent,not_urgent,0.49893802404403687
+PyTorch BiLSTM,audio_08_not_urgent,"Today we will have a chat about what physiology is, what it deals with, and what kind of discipline it is, so we will try to be very informal.",not_urgent,urgent,0.5281959772109985
+PyTorch BiLSTM,audio_10_not_urgent,"A straight line has the characteristic of having a constant rate of growth or decline, so for a straight line, the derivative will be constant. The equation of the line is y equals mx plus q, and the rate of change is precisely represented by the value of m.",not_urgent,urgent,0.5450963377952576
+BERT-tiny,audio_05_not_urgent,One of the things I try to explore in this course is the link between the analytical nature of physics equations and their graphical representation.,not_urgent,urgent,0.6458420753479004
+BERT-tiny,audio_08_not_urgent,"Today we will have a chat about what physiology is, what it deals with, and what kind of discipline it is, so we will try to be very informal.",not_urgent,urgent,0.6262579560279846
+BERT-tiny,audio_10_not_urgent,"A straight line has the characteristic of having a constant rate of growth or decline, so for a straight line, the derivative will be constant. The equation of the line is y equals mx plus q, and the rate of change is precisely represented by the value of m.",not_urgent,urgent,0.5858224034309387
+BERT-tiny,audio_15_not_urgent,You should consult your lawyer if you are not sure you have all the necessary rights to distribute the work.,not_urgent,urgent,0.6489313244819641
